@@ -48,7 +48,7 @@
 
 **Other**
 <p>
-<img alt="android" src="https://img.shields.io/badge/Android-15-00E886?style=flat-square&logo=Android" />
+<img alt="android" src="https://img.shields.io/badge/Android-16-00E886?style=flat-square&logo=Android" />
 <img alt="xiaomi" src="https://img.shields.io/badge/oppo%20Fnd x6 Pro-FF6700?style=flat-square&logo=Xiaomi" />
 <img alt="cloudflare" src="https://img.shields.io/badge/CloudFlare-F38020?style=flat-square&logo=CloudFlare&logoColor=ffffff" />
 
