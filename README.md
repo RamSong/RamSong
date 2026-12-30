@@ -4,6 +4,7 @@
 
 >这里会存一些折腾笔记，日常思考，心得感悟。
 
+最后编辑时间2024还是25来着，暂时不改了。
 ----
 
 **Web Developer**
@@ -48,7 +49,7 @@
 **Other**
 <p>
 <img alt="android" src="https://img.shields.io/badge/Android-15-00E886?style=flat-square&logo=Android" />
-<img alt="xiaomi" src="https://img.shields.io/badge/Xiaomi-Redmi%20Note12TPro-FF6700?style=flat-square&logo=Xiaomi" />
+<img alt="xiaomi" src="https://img.shields.io/badge/oppo%20Fnd x6 Pro-FF6700?style=flat-square&logo=Xiaomi" />
 <img alt="cloudflare" src="https://img.shields.io/badge/CloudFlare-F38020?style=flat-square&logo=CloudFlare&logoColor=ffffff" />
 
 </p>
