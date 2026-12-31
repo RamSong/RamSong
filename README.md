@@ -1,6 +1,6 @@
 # Hello, I am RamSong 👏🏻
 
->欢迎访问我的博客：<a href="https://ram.wang" target="_blank">RamSong Blog</a>  (已阵亡)
+>欢迎访问我的博客：<a href="https://314413.xyz" target="_blank">RamSong Blog</a>  (已阵亡)
 
 >这里会存一些折腾笔记，日常思考，心得感悟。
 
